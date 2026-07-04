@@ -1,0 +1,139 @@
+/*==========================================================================
+  RESPONSIVE ADAPTATIONS
+  Author: Antigravity Code Assistant
+  Target: Nehanshu Dabde | AI & ML Engineer | Full Stack Developer
+==========================================================================*/
+
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 140px;
+    padding-bottom: 60px;
+  }
+
+  .left {
+    width: 100%;
+    margin-top: 40px;
+  }
+
+  .right {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .social {
+    justify-content: center;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(3, 7, 18, 0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 20px 5%;
+    gap: 20px;
+    z-index: 999;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  /* Timeline adaptation to Single Column */
+  .timeline::after {
+    left: 31px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    padding-left: 70px;
+    padding-right: 25px;
+  }
+
+  .timeline-item::after {
+    left: 23px;
+    right: auto;
+  }
+
+  .left-timeline, .right-timeline {
+    left: 0;
+  }
+}
+
+@media (max-width: 580px) {
+  .left h1 {
+    font-size: 40px;
+  }
+
+  .left h2 {
+    font-size: 24px;
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  .left p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .imageBox {
+    width: 280px;
+    height: 280px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .aboutHome {
+    padding: 35px 20px;
+    border-radius: 16px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn, .btn2 {
+    width: 100%;
+    text-align: center;
+  }
+
+  .back-btn {
+    top: auto;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  }
+
+  .back-btn:hover {
+    transform: translateX(-50%) translateY(-3px);
+  }
+}
